@@ -1,11 +1,25 @@
 # Homework: Pandas
-In this assignment, you will have the opportunity to practice with Pandas. In the file `hw_pandas.py`, create 4 different functions.
+In this assignment, you will have the opportunity to practice with Pandas. In the file `hw_pandas.py`, create 4 different functions to work with the Iris dataset. You will be asked to demonstrate that you can do the following:
+* Load data correctly
+* Calculate basic statistics in python
+* Filter data
 
+The iris dataset is included in your repository.
 
+In each function, you need to include a docstring. A docstring helps users to understand how a function works. Include a docstring using triple-quotation marks
+
+```python
+def my_function(a,b):
+    """
+    This function takes two values and runs them through 2^x, then returns the product of the two results.
+    Input: a, b - float values
+    Output: prod - float values
+    """
+```
+
+When users want to know more about the function, then can run `my_function?` in the python prompt, and it will output the docstring to help users know how the function works.
 
 ## Instructions
-For each of the functions below, include a docstring to describe the purpose of the function
-
 1. Function 1 called `def load_dataset():`
     * Load the `iris` dataset (in the `./data/` folder)
         * You are not allowed to modify the dataset in any way. Load the data properly with the given file as-is.
