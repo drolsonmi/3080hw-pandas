@@ -6,5 +6,5 @@ import hw_pandas as hw
 
 assert hw.load_dataset.__doc__ != None, "The load_dataset function is missing a docstring."
 assert hw.find_stats.__doc__ != None, "The find_stats function is missing a docstring."
-assert hw.species_stats.__doc__ != None, "The species_stats function is missing a docstring."
+assert hw.extract_table_rows.__doc__ != None, "The extract_table_rows function is missing a docstring."
 assert hw.filtered_stats.__doc__ != None, "The filtered_stats function is missing a docstring."
