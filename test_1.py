@@ -4,6 +4,9 @@ import pandas as pd
 import hw_pandas as hw
 
 def test_load_dataset(df):
+    # Load the expected data to compare
+    df = hw.load_dataset()
+    
     # Check shape
     assert df.shape == (150, 5), "The DataFrame shape is incorrect."
 
@@ -15,7 +18,5 @@ def test_load_dataset(df):
     expected_columns = ['Sepal Length (cm)', 'Sepal Width (cm)', 'Petal Length (cm)', 'Petal Width (cm)', 'Species']
     assert list(df.columns) == expected_columns, "Column names do not match the expected names."
 
-# Load the expected data to compare
-df = hw.load_dataset()
 # Run the test
 test_load_dataset(df)
