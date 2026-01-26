@@ -3,7 +3,7 @@ import pytest
 import pandas as pd
 import hw_pandas as hw
 
-def test_load_dataset(df):
+def test_load_dataset():
     # Load the expected data to compare
     df = hw.load_dataset()
     
@@ -19,4 +19,4 @@ def test_load_dataset(df):
     assert list(df.columns) == expected_columns, "Column names do not match the expected names."
 
 # Run the test
-test_load_dataset(df)
+test_load_dataset()
